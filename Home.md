@@ -1,20 +1,20 @@
-# OptiKit — Data-Driven Settings Menu for Unreal Engine
+# OptiKit - Data-Driven Settings Menu for Unreal Engine
 
 A complete, production-ready options menu: video, graphics, audio, controls with full
-key rebinding, and interface/language — all driven by Data Assets, reskinnable in UMG,
+key rebinding, and interface/language - all driven by Data Assets, reskinnable in UMG,
 and integrated with a single Blueprint node.
 
 ## Core Features
 
 **Data-Driven Catalog**
 - 43 ready settings across Video, Graphics, Audio, Controls and Interface
-- Add, remove or rename any setting by editing Data Assets — no code
+- Add, remove or rename any setting by editing Data Assets - no code
 - Your own settings: one Data Asset + one Blueprint event
 
 **Enhanced Input Rebinding**
 - Primary/secondary slots, separate keyboard and gamepad sets
 - Swap/Replace/Cancel conflict flow, capture timeout, reserved keys
-- Sensitivity, invert and deadzone as modifiers — source assets never modified
+- Sensitivity, invert and deadzone as modifiers - source assets never modified
 
 **One-Node Integration**
 - `Toggle Settings Menu` from any player controller
@@ -46,13 +46,13 @@ and integrated with a single Blueprint node.
 6. [Step 6: Your Own Settings](Step-6-Custom-Settings)
 7. [Step 7: Localization](Step-7-Localization)
 8. [Step 8: Blueprint API](Step-8-Blueprint-API)
-9. [Settings Reference](Settings-Reference) — every shipped setting in one table
+9. [Settings Reference](Settings-Reference) - every shipped setting in one table
 
 ## Ideal For
 
 - Any PC game that needs a shippable options menu today
 - Teams that want designers to own the menu without touching code
-- Gamepad-first games — the whole menu works without a mouse
+- Gamepad-first games - the whole menu works without a mouse
 
 ## Requirements
 
