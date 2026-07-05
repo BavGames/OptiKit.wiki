@@ -1,73 +1,60 @@
-# Release Checklist — v1.0.0
+# OptiKit — Data-Driven Settings Menu for Unreal Engine
 
-Status of every `.agents/rules/fab-compliance.md` requirement. ☐ items need a human
-in the editor (screenshots/video) or an owner decision; everything else is done and
-verified.
+A complete, production-ready options menu: video, graphics, audio, controls with full
+key rebinding, and interface/language — all driven by Data Assets, reskinnable in UMG,
+and integrated with a single Blueprint node.
 
-## Hard requirements
+## Core Features
 
-- [x] Compiles from source, zero errors/warnings on UE 5.0.3 (source build), verified
-  after deleting `Intermediate/` + `Binaries/` (fresh-clone rebuild).
-- [x] No third-party content: all content is commandlet-generated (widgets, catalog,
-  demo map) or engine-bundled (`/Engine/BasicShapes/Cube`); no fonts, icons or sounds
-  shipped.
-- [x] `Resources/Icon128.png` present, self-made.
-- [x] Clean asset names throughout (`DA_Ok*`, `WBP_Ok*`, `SC_Ok*`, `Cue_Ok*`,
-  `IA_Ok*`, `IMC_Ok*`); no leftover test assets — `/OptiKit/ThemeProof/` is a shipped
-  feature (reskin proof), documented in `docs/Step-5-Theming.md`.
-- [x] Demo works out of the box: enable plugin → open `/OptiKit/Demo/DemoMap` → Play.
-  Movement, rebinding with visible effects, pause-menu flow and per-channel audio cues
-  all function without any project configuration (the demo brings its own Enhanced
-  Input objects).
-- [x] No calls home, no analytics, no network access.
+**Data-Driven Catalog**
+- 43 ready settings across Video, Graphics, Audio, Controls and Interface
+- Add, remove or rename any setting by editing Data Assets — no code
+- Your own settings: one Data Asset + one Blueprint event
 
-## Documentation deliverables
+**Enhanced Input Rebinding**
+- Primary/secondary slots, separate keyboard and gamepad sets
+- Swap/Replace/Cancel conflict flow, capture timeout, reserved keys
+- Sensitivity, invert and deadzone as modifiers — source assets never modified
 
-- [x] `README.md` quickstart under 10 steps (5 numbered steps).
-- [x] `docs/` is a wiki-style guide (GitHub-wiki uploadable, one page per file):
-  `Home.md`, `Step-1-Installation` … `Step-8-Blueprint-API`, `Settings-Reference.md`,
-  `_Sidebar.md`; plus engine-version notes (`version-notes.md`).
-- [ ] Editor UI screenshots inside the docs — capture per the plan in
-  `docs/store/StoreListing.md` (needs a human in the editor).
-- [x] `CHANGELOG.md` in keep-a-changelog format; 1.0.0 entry cut.
-- [x] Known-limitations list (README).
+**One-Node Integration**
+- `Toggle Settings Menu` from any player controller
+- Input mode, cursor and pause handled for you and restored on close
 
-## Store listing assets
+**Fully Reskinnable**
+- All behavior in C++, all visuals in UMG widgets
+- Two complete skins included as living proof
+- Real example widgets visible in the designer, editable slot layout
 
-- [x] Description text, version table, tags — `docs/store/StoreListing.md`.
-- [x] Copy-paste sheet for every Fab form field (title, description, technical
-  details, tags, price) — `docs/store/FabListing.md`.
-- [ ] Gallery images 1920×1080 — capture plan ready (6 shots), needs the editor.
-- [ ] 60–120 s video — script ready, needs recording.
-- [ ] Distribution zip excludes internal docs: `docs/store/`, `pricing-research.md`,
-  `ReleaseChecklist.md`, `KULLANIM.md`, `.agents/` (see FabListing.md §8).
+**Safe & Truthful**
+- Resolution/window-mode countdown with auto-revert
+- Hardware benchmark, live brightness preview, restart notice
+- 84 automation tests drive both skins through real interactions
 
-## Support policy
+**Player-Friendly**
+- Live language switch without restart, FPS counter
+- Per-channel volume mixing, mute on focus loss
+- Full gamepad-only navigation end to end
+- DLSS / FSR / FSR 2 / XeSS entries appear automatically when installed
 
-- [x] README `Support` section with contact + response-time expectation.
-- [x] `.uplugin` SupportURL set to the same contact.
-- [x] Version-stamped startup log: `OptiKit v1.0.0 initialized` (reads VersionName
-  from the descriptor, so version bumps never desync the log).
+## Guide
 
-## Pricing
+1. [Step 1: Installation](Step-1-Installation)
+2. [Step 2: Opening the Menu](Step-2-Opening-The-Menu)
+3. [Step 3: Settings Catalog](Step-3-Settings-Catalog)
+4. [Step 4: Key Rebinding & Controls](Step-4-Key-Rebinding)
+5. [Step 5: Theming & Reskin](Step-5-Theming)
+6. [Step 6: Your Own Settings](Step-6-Custom-Settings)
+7. [Step 7: Localization](Step-7-Localization)
+8. [Step 8: Blueprint API](Step-8-Blueprint-API)
+9. [Settings Reference](Settings-Reference) — every shipped setting in one table
 
-- [x] `docs/pricing-research.md` comparison prepared.
-- [ ] Owner decision on the launch price (verify live Fab listings first).
+## Ideal For
 
-## Final gates (all previous phases re-run)
+- Any PC game that needs a shippable options menu today
+- Teams that want designers to own the menu without touching code
+- Gamepad-first games — the whole menu works without a mouse
 
-- [x] Full automation suite: 82/82 green, 0 failures.
-- [x] `-run=OkCatalogCheck`: 43 definitions, 0 problems (host-project advisories about
-  legacy input classes / cook directories are expected and intentional).
-- [x] Content regeneration idempotent: `OkThemeBuild` 0 warnings, `OkDemoBuild`
-  regenerates map + channel cues.
+## Requirements
 
-## Open owner decisions (flagged during development, none blocking)
-
-- ~~Copyright holder~~ — resolved: all sources carry
-  `Copyright (c) 2026 Bav Games. All Rights Reserved.`, `.uplugin` CreatedBy is
-  `Bav Games`.
-- `Gfx.Preset` default ships as High (catalog sheet suggested first-boot
-  auto-benchmark; the benchmark stays available as `Gfx.RunBenchmark`).
-- Key glyph textures intentionally not shipped (name-text fallback); revisit post-1.0.
-- Launch price (see pricing research).
+- Unreal Engine **5.0.3+**
+- No third-party dependencies (Enhanced Input is a built-in engine plugin)
