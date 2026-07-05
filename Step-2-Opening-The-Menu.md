@@ -8,7 +8,7 @@ In your own player controller Blueprint, bind any key event (e.g. **M**) to
 - creates the menu widget and adds it to the viewport,
 - switches to UI-only input with the cursor shown,
 - pauses the game (optional `Pause Game` pin),
-- and undoes all of it when the menu closes — via Escape, gamepad B, the footer
+- and undoes all of it when the menu closes - via Escape, gamepad B, the footer
   Cancel button, or a `Close Settings Menu` call.
 
 `Open Settings Menu`, `Close Settings Menu`, `Is Settings Menu Open` and
@@ -28,7 +28,7 @@ Point the project setting at your own copy once and every call opens it.
 ## Close keys
 
 Escape + gamepad B by default. Change them under **Project Settings → Plugins →
-OptiKit → Menu Close Keys** — list one keyboard and one gamepad key. If you pick a
+OptiKit → Menu Close Keys** - list one keyboard and one gamepad key. If you pick a
 rebindable key, add it to **Reserved Rebind Keys** too so players cannot bind it to
 an action.
 
@@ -48,6 +48,6 @@ an action.
 The classic flow still works: `Create Widget (WBP_OkSettingsMenu)` →
 `Add to Viewport` → set your input mode → bind the menu's **On Close Requested**
 event and restore input there. Without a binding the menu still removes itself on a
-close key — restoring your input mode is the only part it cannot do for you.
+close key - restoring your input mode is the only part it cannot do for you.
 
 Next: [Step 3: Settings Catalog](Step-3-Settings-Catalog)
