@@ -6,7 +6,7 @@
   it under **Edit → Plugins → Installed → OptiKit** and restart the editor.
 - **Manual**: copy the `OptiKit` folder into `<YourProject>/Plugins/` and restart.
 
-C++ is not required in your project — the plugin compiles on its own.
+C++ is not required in your project - the plugin compiles on its own.
 
 ## 2. Activate Enhanced Input (one-time, for the Controls tab)
 
@@ -26,7 +26,7 @@ runs its own Enhanced Input objects, so it works either way.
 ## 3. Packaging note
 
 If your project cooks specific maps only, add `/OptiKit` to
-**Project Settings → Packaging → Additional Asset Directories to Cook** — otherwise
+**Project Settings → Packaging → Additional Asset Directories to Cook** - otherwise
 the catalog and theme assets are dropped and the menu ships empty. The catalog check
 reminds you about this.
 
@@ -38,9 +38,9 @@ filter) and press Play:
 - **M** or the gamepad **View/Select** button opens the menu and pauses the game;
   Escape / gamepad B / the Cancel button closes it.
 - The pawn flies with the demo bindings; **Jump hops, Fire reverses a showcase cube's
-  spin, Interact pauses the nearest one** — rebind them and the new keys work
+  spin, Interact pauses the nearest one** - rebind them and the new keys work
   instantly.
-- `Video.FieldOfView` drives the demo camera through the delegate applier — the live
+- `Video.FieldOfView` drives the demo camera through the delegate applier - the live
   example of [Step 6](Step-6-Custom-Settings).
 - Each sound emitter plays a `Cue_Ok*` cue routed to its channel's sound class: drop a
   Wave Player into a cue and the matching volume slider drives it.
