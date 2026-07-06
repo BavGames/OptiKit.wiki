@@ -23,9 +23,13 @@ UOkSettings.DefaultTheme ──► UOkTheme (DA_OkThemeDefault)
 ```
 
 The menu widget resolves its theme from its own `Theme` property first, then
-**Project Settings → Plugins → OptiKit → Default Theme**. The shipped menu WBPs come
-with their theme pre-assigned - clear the widget's `Theme` field to let the project
-setting drive it instead.
+**Project Settings → Plugins → OptiKit → Default Theme**. The shipped default menu
+leaves `Theme` empty, so the project setting drives it out of the box - swap the
+theme there and the whole menu follows. The ThemeProof menu pins its own theme on
+the widget: the per-widget override in action.
+
+<!-- shot: DA_OkThemeDefault open in the details panel, all class fields visible -->
+<img width="983" height="631" alt="image" src="https://github.com/user-attachments/assets/8dbf777b-3d2e-4d9b-88bf-1831f55e8362" />
 
 ## Reskin in five steps
 
@@ -42,6 +46,13 @@ setting drive it instead.
 You can replace as little as one widget - unchanged fields keep pointing at the
 shipped WBPs. The plugin ships a second complete skin (`/OptiKit/ThemeProof/`) as
 proof; the automation suite drives both skins through the same interactions.
+
+<!-- shot: default theme and ThemeProof menus side by side, two PIE captures composited into one image -->
+## Example Theme Default
+<img width="985" height="633" alt="image" src="https://github.com/user-attachments/assets/d91a69b9-da7d-4db8-9504-fa253f526cbd" />
+
+## Example Theme Prof
+<img width="985" height="633" alt="image" src="https://github.com/user-attachments/assets/5002fa06-4f04-41b8-9427-498fc9390b63" />
 
 ## Example widgets in the designer
 
