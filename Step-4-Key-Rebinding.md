@@ -26,6 +26,9 @@ The rebind rows come from a **Rebindable Action Set** Data Asset
 Keys held by non-rebindable actions are reserved - Replace can never silently unbind
 movement.
 
+<!-- shot: DA_OkActions (Rebindable Action Set) open in the details panel, entries expanded so Action Id / Input Action / Source Context show -->
+<img width="983" height="690" alt="image" src="https://github.com/user-attachments/assets/128fd7e7-ea61-4a01-afcf-f663d0f4599a" />
+
 ## What players get
 
 - One row per rebindable action, **primary + secondary** slot, separate keyboard and
@@ -36,6 +39,9 @@ movement.
 - Key glyphs come from the theme's key-icon library ([Step 5](Step-5-Theming));
   without an icon the key name is shown as text.
 - **Reset All Bindings** restores the source-context defaults behind a confirmation.
+
+<!-- shot: Controls tab in PIE, conflict dialog (Swap/Replace/Cancel) open over a key-bind row, device tab buttons visible -->
+<img width="985" height="633" alt="image" src="https://github.com/user-attachments/assets/db5e8d21-983b-4bca-a33e-b6bccc55d9a5" />
 
 ## Sensitivity, invert, deadzone
 
