@@ -28,6 +28,9 @@ runs its own Enhanced Input objects, so it works either way.
 
 ## 3. Packaging note
 
+<img width="835" height="65" alt="image" src="https://github.com/user-attachments/assets/fe0570a7-7e8b-476a-b993-861f5f738e94" />
+
+
 If your project cooks specific maps only, add `/OptiKit` to
 **Project Settings → Packaging → Additional Asset Directories to Cook** - otherwise
 the catalog and theme assets are dropped and the menu ships empty. The catalog check
