@@ -8,6 +8,9 @@
 
 C++ is not required in your project - the plugin compiles on its own.
 
+<!-- shot: Edit > Plugins window filtered to OptiKit, checkbox enabled -->
+<img width="983" height="620" alt="image" src="https://github.com/user-attachments/assets/e54a14bd-3484-438d-bdf4-b154d64913df" />
+
 ## 2. Activate Enhanced Input (one-time, for the Controls tab)
 
 On UE 5.0 enabling the Enhanced Input plugin does **not** switch the project's input
@@ -44,6 +47,9 @@ filter) and press Play:
   example of [Step 6](Step-6-Custom-Settings).
 - Each sound emitter plays a `Cue_Ok*` cue routed to its channel's sound class: drop a
   Wave Player into a cue and the matching volume slider drives it.
+
+<!-- shot: demo map in PIE from the player start, showcase cubes and emitters visible, FPS counter on, menu closed -->
+<img width="985" height="621" alt="image" src="https://github.com/user-attachments/assets/b1734bf8-02cb-4103-82f9-7c18530fa9af" />
 
 ## Validate anytime
 
