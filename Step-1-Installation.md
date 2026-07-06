@@ -36,6 +36,12 @@ If your project cooks specific maps only, add `/OptiKit` to
 the catalog and theme assets are dropped and the menu ships empty. The catalog check
 reminds you about this.
 
+**Blueprint-only projects with a manual install**: when the plugin sits in
+`<YourProject>/Plugins/`, set **Project Settings > Packaging > Build** to **Always**
+(or add any empty C++ class to the project). Otherwise packaging stages the stock
+game executable without the plugin's C++ modules and the packaged game refuses to
+start. Engine installs from Fab are not affected.
+
 ## 4. Try the demo
 
 Open `/OptiKit/Demo/DemoMap` (enable *Show Plugin Content* in the content browser
