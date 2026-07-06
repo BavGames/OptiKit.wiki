@@ -8,7 +8,7 @@ the sort-order fields. No widget or code work, ever.
 Enable *Show Plugin Content* in the content browser filter to see `/OptiKit/`.
 
 <!-- shot: a DA_Ok* setting Data Asset open in the details panel, /OptiKit/Catalog folder visible in the content browser next to it -->
-![A setting definition Data Asset](images/definition-asset.png)
+<img width="983" height="620" alt="image" src="https://github.com/user-attachments/assets/96f424f3-aea0-43c1-a54c-c2efe3206c6e" />
 
 ## Remove a setting
 
