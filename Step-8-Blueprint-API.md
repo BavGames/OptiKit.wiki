@@ -5,13 +5,16 @@
 | Node | What it does |
 |---|---|
 | `Toggle Settings Menu` | Opens when closed, closes when open |
-| `Open Settings Menu` | Opens (returns the widget); `Menu Class`, `Pause Game`, `ZOrder` pins |
+| `Open Settings Menu` | Opens (returns the widget); `Pause Game` and `ZOrder` pins |
 | `Close Settings Menu` | Closes and restores input, cursor and pause |
 | `Is Settings Menu Open` | True while this player's menu is open |
 | `Get Settings Menu` | The open menu widget, or null |
 | `Set Player Camera Fov` | Locks the camera FOV - the pair of the `Video.FieldOfView` delegate row |
 
 All take a Player Controller (auto-filled inside controller Blueprints).
+
+<!-- shot: BP context menu with "optikit" typed in the search box, the OptiKit node categories listed -->
+<img width="996" height="629" alt="image" src="https://github.com/user-attachments/assets/148ce611-0097-4f11-b256-0d2560a25354" />
 
 ## UOkSettingsSubsystem - values & state
 
