@@ -17,6 +17,8 @@ category loses all definitions, its tab disappears too. Run
 **Tools → OptiKit → Check Settings Catalog** afterwards - it flags leftovers such as
 another row's edit condition pointing at the deleted id.
 
+<img width="983" height="751" alt="image" src="https://github.com/user-attachments/assets/cc74c24a-f329-4a20-991a-39c06e42dcbd" />
+
 ## Rename / re-word a setting
 
 Open the Data Asset:
