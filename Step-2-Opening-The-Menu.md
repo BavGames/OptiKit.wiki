@@ -11,19 +11,19 @@ In your own player controller Blueprint, bind any key event (e.g. **M**) to
 - and undoes all of it when the menu closes - via Escape, gamepad B, the footer
   Cancel button, or a `Close Settings Menu` call.
 
+<!-- shot: player controller event graph, key event M wired into a Toggle Settings Menu node -->
+<img width="983" height="620" alt="image" src="https://github.com/user-attachments/assets/8d273a4d-055e-412b-b0ea-75cb6e9297ff" />
+
 `Open Settings Menu`, `Close Settings Menu`, `Is Settings Menu Open` and
 `Get Settings Menu` cover the non-toggle flows. Per-player state lives in a local
 player subsystem, so split-screen players get independent menus.
 
 ## Which widget opens?
 
-The class resolves in this order:
-
-1. the node's **Menu Class** pin (leave empty normally),
-2. **Project Settings → Plugins → OptiKit → Menu Widget Class**,
-3. the shipped `WBP_OkSettingsMenu`.
-
-Point the project setting at your own copy once and every call opens it.
+**Project Settings → Plugins → OptiKit → Menu Widget Class** - it ships pointing at
+`WBP_OkSettingsMenu`. Point it at your own copy once and every open call in the
+project uses it. One setting, one source of truth; if the field is ever emptied, the
+shipped menu still opens.
 
 ## Close keys
 
@@ -42,6 +42,9 @@ an action.
 | Autosave On Change | Commit every change instantly instead of waiting for Apply |
 | Text Library | Data Asset for dialog/error texts ([Step 7](Step-7-Localization)) |
 | Definition Scan Paths | Content paths scanned for setting Data Assets |
+
+<!-- shot: Project Settings > Plugins > OptiKit page, Menu section expanded (Menu Widget Class + Menu Close Keys visible) -->
+![OptiKit project settings](images/project-settings.png)
 
 ## Manual control (optional)
 
