@@ -4,8 +4,7 @@ A complete, production-ready options menu: video, graphics, audio, controls with
 key rebinding, and interface/language - all driven by Data Assets, reskinnable in UMG,
 and integrated with a single Blueprint node.
 
-<!-- shot: PIE at 1080p, demo map, menu open on the Graphics tab, description panel visible -->
-![The settings menu in the demo map](images/menu-overview.png)
+<img width="909" height="115" alt="image" src="https://github.com/user-attachments/assets/39c88233-c9c8-4ae7-a442-ead247a1c83d" />
 
 ## Core Features
 
