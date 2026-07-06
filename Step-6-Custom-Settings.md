@@ -21,7 +21,7 @@ the menu builds the row for you.
    `/Game/Settings`.
 
 <!-- shot: a custom float definition asset in the details panel, Setting Id / Display Name filled, Applier Binding Type set to Delegate -->
-![A custom setting definition](images/custom-setting-asset.png)
+<img width="996" height="629" alt="image" src="https://github.com/user-attachments/assets/d4e97ed3-5270-4e59-8c7e-596312cdaefd" />
 
 The row now appears in the menu, persists, and survives restarts. The shipped
 `Video.FieldOfView`, `Ctrl.GamepadVibration`, `UI.CameraShake` and
