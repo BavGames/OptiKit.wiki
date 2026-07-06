@@ -20,6 +20,9 @@ the menu builds the row for you.
    **Project Settings → Plugins → OptiKit → Definition Scan Paths** → add
    `/Game/Settings`.
 
+<!-- shot: a custom float definition asset in the details panel, Setting Id / Display Name filled, Applier Binding Type set to Delegate -->
+![A custom setting definition](images/custom-setting-asset.png)
+
 The row now appears in the menu, persists, and survives restarts. The shipped
 `Video.FieldOfView`, `Ctrl.GamepadVibration`, `UI.CameraShake` and
 `Audio.SubtitleSize` rows use exactly this pattern.
@@ -32,6 +35,9 @@ In any long-lived Blueprint (GameInstance, player controller, manager actor):
 2. `Get Delegate Applier` → **Bind Event to On Setting Applied**
 3. In the event, branch on `Setting Id` and use the value fields of the
    `Ok Setting Value` struct (`bBoolValue`, `FloatValue`, `IntValue`, `OptionValue`).
+
+<!-- shot: BP graph with Get Subsystem > Get Delegate Applier > Bind Event to On Setting Applied and a Switch on Setting Id in the event -->
+<img width="895" height="369" alt="image" src="https://github.com/user-attachments/assets/1d93c66a-3aed-4d5e-8b9d-d4615958252e" />
 
 Values are (re)broadcast automatically at game start. If you bind later than that,
 call **Replay Delegate Settings** once after binding to catch up. Triggers work the
