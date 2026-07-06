@@ -6,6 +6,14 @@ and integrated with a single Blueprint node.
 
 <img width="909" height="115" alt="image" src="https://github.com/user-attachments/assets/39c88233-c9c8-4ae7-a442-ead247a1c83d" />
 
+[![](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge)](https://discord.gg/nkAWDqfMm2)
+[![](https://img.shields.io/badge/FAB-black?style=for-the-badge)](https://www.fab.com/tr/sellers/BavGames)
+[![](https://img.shields.io/badge/YOUTUBE-red?style=for-the-badge)](https://www.youtube.com/@bavgames_)
+[![](https://img.shields.io/badge/INSTAGRAM-orange?style=for-the-badge)](https://www.instagram.com/bavgames_/)
+[![](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge)](https://www.linkedin.com/in/cehennem-aslan%C4%B1/)
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/WS4kIVgAY-w?width=520&height=300&duration=500)](https://www.youtube.com/watch/WS4kIVgAY-w)
+
 ## Core Features
 
 **Data-Driven Catalog**
