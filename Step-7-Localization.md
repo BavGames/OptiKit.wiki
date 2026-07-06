@@ -28,6 +28,9 @@ Dashboard flow picks all of it up.
 5. **Gather Text** → translate (built-in editor or PO export/import) →
    **Compile Text**.
 
+<!-- shot: Localization Dashboard, Game target with two+ cultures added, the Plugins/OptiKit/Content/* wildcard visible in Gather from Packages -->
+<img width="996" height="629" alt="image" src="https://github.com/user-attachments/assets/0b245f21-5f52-41ad-891d-de5315a588af" />
+
 ## The Language row
 
 `UI.Language` fills its options from the cultures that have compiled localization
@@ -35,6 +38,9 @@ data - after **Compile Text**, new languages appear automatically with native-na
 labels ("Türkçe", "Deutsch"). Switching is live, no restart; the choice persists and
 is restored at boot. In PIE the switch drives the game localization preview only -
 the editor's own language is never touched.
+
+<!-- shot: Interface tab in PIE, Language row open with several native-name options visible -->
+<img width="985" height="633" alt="image" src="https://github.com/user-attachments/assets/0d01cedd-c7e0-4b79-b7e6-8708301ce38b" />
 
 For **packaged builds**, also tick your cultures under
 **Project Settings → Packaging → Localizations to Package**.
