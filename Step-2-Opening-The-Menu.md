@@ -44,7 +44,7 @@ an action.
 | Definition Scan Paths | Content paths scanned for setting Data Assets |
 
 <!-- shot: Project Settings > Plugins > OptiKit page, Menu section expanded (Menu Widget Class + Menu Close Keys visible) -->
-![OptiKit project settings](images/project-settings.png)
+<img width="983" height="620" alt="image" src="https://github.com/user-attachments/assets/58da3ab6-8af2-4e36-a613-c9fd6fb2f4de" />
 
 ## Manual control (optional)
 
